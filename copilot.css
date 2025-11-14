@@ -1,0 +1,131 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Layout geral */
+body {
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+  background: #2c3e50;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 4px solid #1abc9c;
+}
+
+header h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Títulos principais */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#titulo {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+#subtitulo {
+  font-size: 1.2rem;
+  color: #1abc9c;
+  margin-bottom: 20px;
+}
+
+/* Labels e inputs */
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #1abc9c;
+  outline: none;
+}
+
+/* Seções */
+h4 {
+  margin-top: 20px;
+  color: #2c3e50;
+  border-left: 4px solid #1abc9c;
+  padding-left: 8px;
+}
+
+h5 {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+  margin: 5px 8px 5px 0;
+}
+
+/* Botões */
+button {
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px 5px 0 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #16a085;
+}
+
+/* Resultados */
+#resultados, #media {
+  margin-top: 25px;
+  padding: 15px;
+  background: #ecf0f1;
+  border-radius: 6px;
+  min-height: 40px;
+  font-weight: 500;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background: #2c3e50;
+  color: #fff;
+  border-top: 4px solid #1abc9c;
+}

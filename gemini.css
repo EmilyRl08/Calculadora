@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #007bff; /* Azul profissional */
+    --accent-color: #28a745; /* Verde para ações */
+    --bg-light: #f8f9fa; /* Fundo claro */
+    --text-dark: #333;
+    --card-bg: #ffffff;
+    --border-radius: 8px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* -------------------------------------------
+   HEADER E FOOTER
+   ------------------------------------------- */
+header {
+    background-color: var(--primary-color);
+    color: var(--card-bg);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header h3 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+footer {
+    margin-top: auto; /* Empurra o footer para o final */
+    padding: 1rem;
+    background-color: #e9ecef; /* Cinza claro */
+    color: #6c757d;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid #dee2e6;
+}
+
+/* -------------------------------------------
+   MAIN CONTENT (CARD PRINCIPAL)
+   ------------------------------------------- */
+main {
+    max-width: 800px;
+    width: 95%;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+/* Títulos */
+#titulo {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+#subtitulo {
+    font-size: 1.25rem;
+    color: #6c757d;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #dee2e6;
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+
+h4 {
+    font-size: 1.15rem;
+    color: var(--text-dark);
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 4px;
+    border-left: 5px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+h5 {
+    font-size: 1rem;
+    color: #495057;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* -------------------------------------------
+   ELEMENTOS DE FORMULÁRIO
+   ------------------------------------------- */
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #495057;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ced4da;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+/* Estilo para Radio Buttons (Séries e Turmas) */
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+input[type="radio"] {
+    margin-right: 0.5rem;
+    transform: scale(1.1); /* Deixa o radio um pouco maior */
+}
+
+/* Agrupamento de Atividades e Notas */
+#licao, #nota {
+    width: calc(50% - 0.75rem); /* Divide a linha */
+    display: inline-block;
+}
+
+#licao {
+    margin-right: 1.5rem;
+}
+
+/* -------------------------------------------
+   BOTÕES
+   ------------------------------------------- */
+button {
+    padding: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    flex-grow: 1; /* Permite que os botões se expandam */
+    min-width: 150px;
+}
+
+#botaoAdicionar {
+    background-color: var(--primary-color);
+    color: white;
+    margin-right: 1rem;
+}
+
+#botaoAdicionar:hover {
+    background-color: #0056b3; /* Azul mais escuro no hover */
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+#botaoMedia {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+#botaoMedia:hover {
+    background-color: #1e7e34; /* Verde mais escuro no hover */
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* Container para os botões para melhor alinhamento */
+.button-container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* -------------------------------------------
+   RESULTADOS E MÍDIA
+   ------------------------------------------- */
+#resultados, #media {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px dashed var(--primary-color);
+    border-radius: var(--border-radius);
+    background-color: #e9f5ff; /* Fundo leve para destaque */
+    min-height: 50px;
+    font-weight: 500;
+}
+
+#media {
+    margin-top: 1rem;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+/* -------------------------------------------
+   RESPONSIVIDADE (MOBILE)
+   ------------------------------------------- */
+@media (max-width: 600px) {
+    main {
+        padding: 1.5rem;
+        margin: 1rem auto;
+    }
+
+    #titulo {
+        font-size: 1.75rem;
+    }
+
+    #subtitulo {
+        font-size: 1.1rem;
+    }
+
+    /* Empilha lição e nota em telas pequenas */
+    #licao, #nota {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 1.5rem;
+        display: block;
+    }
+
+    /* Botões empilhados */
+    .button-container {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
